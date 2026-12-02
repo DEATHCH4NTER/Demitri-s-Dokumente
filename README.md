@@ -22,3 +22,4 @@ i may be cold but when im already comfortable enough with someone, i may talk a 
 *@ lid<3 — meine liebe, ich liebe dich.*
 
 auf wiedersehen.
+fyi im a black person.
