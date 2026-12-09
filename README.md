@@ -1,6 +1,6 @@
 # Demitri-s-Dokumente
 gruße, ich bin Demitri Han Schell, call me Demi.
-⟩⟩ he/any, prefer he/him more . intj-t 5w6 sp/so 583 . semi-verbal
+⟩⟩ he/any, prefer he/him more . intj-t 5w6 sp/so 583 .
 
 *i have a lot of fictionkins but mostly I'm Lieutenant Archie Hicox from Inglorious Basterd and Thomas Shelby from Peaky blinders.*
 
