@@ -17,6 +17,8 @@ the long long holiday, centaura, inglorious basterd, T-34, Black Sheep (2010. it
 
 i may be cold but when im already comfortable enough with someone, i may talk a lot, sometimes. i love making historical ocs ja especially ww2
 
+NOTE : please do not ask about my personal stuff/info unless i trust you enough and gave some information to you. do not randomly vent to me okay, ask first.
+
 *if you're a sensitive person. i dont recommend having conversations with me.*
 
 *@ lid<3 — meine liebe, ich liebe dich.*
