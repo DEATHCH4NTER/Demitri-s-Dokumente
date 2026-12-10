@@ -9,7 +9,7 @@ gruße, ich bin Demitri Han Schell, call me Demi.
 current interest : Guts & Blackpowder, WW2, 
 the long long holiday, centaura, dead ahead, entrenched, inglorious basterd, T-34, Black Sheep (2010. its about ww2 german vs soviets), call of duty, ongezellig/onion dweller, pokemon, mlbb, Girls und panzer, Highschool fleet, azur lane, Record of Ragnarok, JJBA, American Psycho, world of warships, das boot, marikinonline4 (more but currently focused on history especially ww2 or the ships)
 
-*dni : homophobics, troublesome & ppl who can't respect other's boundaries. do not be an asshole*
+*dni : homophobics, troublesome & ppl who can't respect other's boundaries. do not be an asshole* and communist people/soviet glazer.
 
  — nein, i do not support any ideologies of my cosplays nor ocs. dont think i support any ideologies or propaganda. do not call me a nazi or something like that it irritates me.
 
