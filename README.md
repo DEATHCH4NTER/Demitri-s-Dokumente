@@ -17,7 +17,7 @@ the long long holiday, centaura, dead ahead, entrenched, inglorious basterd, T-3
 
 i may be cold but when im already comfortable enough with someone, i may talk a lot, sometimes. i love making historical ocs ja especially ww2
 
-please do not ask about my personal stuff/info unless i trust you enough and gave some information to you, trust is gained not forced. do not randomly vent to me okay, ask first.
+please do not ask about my personal stuff/info unless i trust you enough and gave some information to you, trust is earned not forced. do not randomly vent to me okay, ask first.
 
 *if you're a sensitive person. i dont recommend having conversations with me.*
 
