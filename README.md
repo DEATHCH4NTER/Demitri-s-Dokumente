@@ -2,7 +2,7 @@
 gruße, ich bin Demitri Han Schell, call me Demi.
 ⟩⟩ he/any, prefer he/him more . intj-t 5w6 sp/so 583 .
 
-*i have a lot of fictionkins but mostly I'm Lieutenant Archie Hicox from Inglorious Basterd and Thomas Shelby from Peaky blinders.*
+*i have a lot of fictionkins but mostly I'm Lieutenant Archie Hicox from Inglorious Basterd, Thomas Shelby from Peaky blinders and Mika from Girls und panzer.*
 
  not a very talkative person, but int & c+h freely, i don't really mind but iwc. w2i
 
