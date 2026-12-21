@@ -11,7 +11,7 @@ the long long holiday, centaura, dead ahead, entrenched, inglorious basterd, T-3
 
 *dni : homophobics, troublesome & ppl who can't respect other's boundaries. do not be an asshole*
 
-do not friend if -15
+do not friend if -14
 
  — nein, i do not support any ideologies of my cosplays nor ocs. dont think i support any ideologies or propaganda. do not call me a nazi or something like that it irritates me.
 
